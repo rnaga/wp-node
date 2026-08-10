@@ -1,6 +1,6 @@
 {
   "name": "@rnaga/wp-node",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "",
   "scripts": {
     "build": "rm -rf ./dist && tsc --project tsconfig.build.json && npm run copyfiles && cp package.json ./dist/",
@@ -32,7 +32,7 @@
     "@types/bcryptjs": "^2.4.6",
     "bcryptjs": "^3.0.2",
     "deep-object-diff": "^1.1.9",
-    "knex": "^3.2.0",
+    "knex": "^3.3.0",
     "moment-timezone": "^0.6.0",
     "mysql2": "^3.14.0",
     "php-serialize": "^5",
